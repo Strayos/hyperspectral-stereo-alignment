@@ -71,4 +71,9 @@ You must remain responsible for the submitted solution. Be prepared to explain t
     - Clearly explain the methods used and the assumptions made.
     - Discuss alternative approaches considered.
     - Justify the chosen approach and describe its known limitations.
+5. Candidate feedback
+    Please include a short feedback section with your submission that addresses:
+    - Approximately how much time you spent and where most of that time went.
+    - Which parts felt straightforward, appropriately challenging, or excessively difficult.
 
+Note that you are not expected to complete every step of the challenge. We are interested in your approach, reasoning, and ability to learn and adapt to an unfamiliar problem. Please submit any partial solution that demonstrates your progress and understanding of the problem.
