@@ -43,18 +43,32 @@ The hyperspectral camera is perpendicular to the belt with 1m distance between t
 The hyperspectral camera has a field of view of 40 degrees. You can see the [sensor model document](assets/Sensormodel_Baldur_S-384N_SN12025_band_113.txt) to understand how the angles are divided between eachp pixel. The sensor model is representing how 384 pixels are being captured in the FOV, not all the pixels share the same area in the real world, this document provides you a process followed by a hyperspectral camera to generate Image.
 The second spatial dimension of hyperspectral image is built over time as the platform or scene moves. As a result, the depth map must be carefully resampled and interpolated to align with the push-broom acquisition geometry.The depth map is of size 384*N where N = 201 frames representing the area of interest mentioned in the test, centered on the rock region. A sample hyperspectral image(not exactly corresponding to the video) is provided to help you understand the spatial distortions associated with this sensor type.
 
+## Requirements
+
+This challenge is intended for internship applicants. Prior experience with hyperspectral imaging, stereo cameras, camera calibration, or the ZED SDK is **not required**. Part of the challenge is learning enough about an unfamiliar problem to produce and validate a practical solution.
+
+You may use any programming language, library, documentation, search tool, or AI coding agent. The use of coding agents is encouraged. We are interested in how effectively you use the tools available to you—not in whether you complete every step from memory or without assistance.
+
+You must remain responsible for the submitted solution. Be prepared to explain the approach, code, assumptions, and results; identify limitations or incomplete parts; and make a small change to the implementation if asked. A working, well-validated solution is preferred, but thoughtful progress with clearly documented blockers is also valuable.
+
 ## Deliverables
-1. Aligned Depth map  
-A final interpolated depth map of size 384 × 201, matching the dimensions of the
-hyperspectral image.
-2. Source code
+
+1. Work process report
+    - Summarize how you broke down the unfamiliar problem and prioritized your time.
+    - List the tools and references you used, including any coding agents.
+    - Include representative prompts or instructions given to coding agents and explain how you reviewed, corrected, and validated their output. A full chat transcript is not required.
+    - Describe important decisions, experiments, failures, blockers, and what you would do next with more time.
+2. Aligned depth map
+    - A final interpolated depth map of size 384 × 201, matching the dimensions of the hyperspectral image.
+    - Include at least one visualization or quantitative check that helps validate the alignment.
+3. Source code
     - 3D processing
     - Orthorectification
     - Registration with hyperspectral coordinates
-    - interpolation/resampling steps
-3. Methodology Report
-    - A Clear explanation of all methods used
-    - Discussion of alternative possible approaches
-    - Justification for the chosen methods
-
+    - Interpolation/resampling
+    - Clear instructions for installing dependencies and running the solution
+4. Methodology report
+    - Clearly explain the methods used and the assumptions made.
+    - Discuss alternative approaches considered.
+    - Justify the chosen approach and describe its known limitations.
 
